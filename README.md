@@ -11,6 +11,7 @@ z manifestem `sophia-plugin.json`. Opis systemu wtyczek, manifestu, API i interf
 | [`wyszukiwarka`](wyszukiwarka/) | Okno „Szukaj” nad mapą: wyszukiwanie w warstwach i polach wskazanych dla projektu; użytkownik znajduje tylko to, co może zobaczyć (prawa warstw, filtr warstwy, zakres danych) |
 | [`eksport`](eksport/) | Pobieranie danych do XLSX, CSV, GeoPackage i paczki SHP (mLas): warstwy projektu (cały zakres albo bieżący widok mapy) i zestawienia innych wtyczek; zakres danych użytkownika, dziennik pobrań |
 | [`wyglad`](wyglad/) | Skórki interfejsu: motywy Sophia, Grafit i Lasy Państwowe, własne motywy z edytorem kolorów (jasny i ciemny), osobny motyw dla projektu, wyłączalna nazwa aplikacji, logo PNG/WEBP w górnym pasku i ikona karty |
+| [`postep`](postep/) | Pasek postępu nad mapą wskazanego projektu: ile obiektów z tabeli „zdobyto” (np. szczyty Korony Gór), osobno dla każdej grupy; po rozwinięciu lista do zdobycia i zdobytych z przejściem do obiektu na mapie |
 | [`przyklad`](przyklad/) | Wtyczka wzorcowa (notatki) — manifest, migracje, API, uprawnienia, strona WebUI |
 
 ## Instalacja na serwerze Sophii

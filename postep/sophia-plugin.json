@@ -1,0 +1,33 @@
+{
+  "id": "postep",
+  "name": "Pasek postępu",
+  "version": "1.0.0",
+  "description": "Pasek postępu nad mapą wskazanego projektu: ile obiektów z tabeli już „zdobyto” (np. szczyty Korony Gór), po rozwinięciu lista obiektów do zdobycia i zdobytych z przejściem do obiektu na mapie.",
+  "sophia": ">=0.10",
+  "requires": {},
+  "capabilities": [
+    {"id": "postep.podglad", "title": "Pasek postępu na mapie"}
+  ],
+  "settings": [
+    {"id": "tytul", "title": "Tytuł paska", "type": "text",
+     "description": "Np. „Korona Gór”. Puste — nazwa warstwy."},
+    {"id": "projekt", "title": "Projekt mapy", "type": "project",
+     "description": "Pasek pokazuje się tylko w tym projekcie."},
+    {"id": "tabela", "title": "Tabela obiektów", "type": "text",
+     "description": "schemat.tabela, np. straznicy.korony_gor_szczyty — projekt musi mieć warstwę z tej tabeli."},
+    {"id": "pole_nazwy", "title": "Pole nazwy", "type": "text",
+     "description": "Nazwa obiektu na liście, np. szczyt."},
+    {"id": "pole_statusu", "title": "Pole „zdobyty”", "type": "text",
+     "description": "Obiekt jest zdobyty, gdy pole ma wartość (data, tak/nie…). Puste, false, 0, „nie” — do zdobycia."},
+    {"id": "pole_grupy", "title": "Pole grupy (opcjonalnie)", "type": "text",
+     "description": "Osobny pasek dla każdej wartości, np. korona."},
+    {"id": "pole_opisu", "title": "Pole opisu (opcjonalnie)", "type": "text",
+     "description": "Dopisek przy nazwie, np. wysokosc_m."},
+    {"id": "jednostka_opisu", "title": "Jednostka opisu (opcjonalnie)", "type": "text",
+     "description": "Np. „m n.p.m.”."},
+    {"id": "sortowanie", "title": "Sortowanie (opcjonalnie)", "type": "text",
+     "description": "Pole kolejności na liście, z „-” na początku malejąco, np. lp albo -wysokosc_m. Puste — po nazwie."}
+  ],
+  "api": {"package": "sophia_plugin_postep"},
+  "web": {"entry": "web/index.js"}
+}
